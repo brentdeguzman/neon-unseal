@@ -10,3 +10,7 @@ Juri Han asset: lawlietrecluze, Sketchfab metadata CC BY 4.0; original character
 Other avatars use remote sources as before.
 
 Pop Arcade: bundled characters now use merged four-sided tiles (Red 250 quads; Juri 247 quads and 6 triangles). Tiles follow the existing surface and retain opaque seal mapping. The remaining VRoid models use their existing grids. New title, help, credits and character select screens. Internet still required for the engine.
+
+
+GITHUB PAGES HOTFIX v0.14.1
+The old juri-model.js is not used. Remove it from the deployed folder. All six juri-part files and juri-assemble.js must be uploaded as regular Git files, not LFS pointers. If Git LFS uses a wildcard rule such as *.js, adjust .gitattributes so these files are not tracked by LFS. index.html is the Pages entry and Neon_Unseal.html is the equivalent local entry. Upload all files into the same publishing directory. Original model data is unchanged.
