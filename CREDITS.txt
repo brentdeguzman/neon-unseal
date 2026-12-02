@@ -1,0 +1,32 @@
+NEON UNSEAL v0.16 — MYSTERY VAULT
+
+Juri Han
+lawlietrecluze (https://sketchfab.com/lawlietrecluze) · CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/streer-fighter-juri-han-t-pose-3b7fc93f59c04a668c108961168cf967
+Original model binary preserved; Rosalyn is an in-game display name.
+
+Rosalyn
+demidrew (https://sketchfab.com/demidrew) · CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/anime-girl-3dc65ecd2fc04f16bea1ec3d7b4673f0
+Original model binary preserved; Rosalyn is an in-game display name.
+
+Garrok · Ashen General
+Zonar (https://sketchfab.com/Zonar) · CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/garrok-the-ashen-general-8d20fc2d023b47d785a36abbf5df0cc9
+Original model binary preserved; Rosalyn is an in-game display name.
+
+Centurion · Assault Mech
+Lagst (https://sketchfab.com/Lagst) · SKETCHFAB Standard (https://sketchfab.com/licenses)
+https://sketchfab.com/3d-models/centurion-heavy-assault-mech-f5536df4400d408096973799d200f797
+Original model binary preserved; Rosalyn is an in-game display name.
+
+Carnotaurus
+Draco (https://sketchfab.com/Draco120) · CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+https://sketchfab.com/3d-models/disney-dinosaur-carnotaurus-30a551b1485640c985ed06f8ea9c73d4
+Original model binary preserved; Rosalyn is an in-game display name.
+
+VRoid avatars: pixiv / VRoid Project (CC0 sample avatars).
+https://opengameart.org/content/vroid-studio-cc0-models
+Engine: Three.js / three-vrm.
+
+IMPORTANT: model license labels are taken from supplied asset metadata, not an independent clearance review. In particular the Centurion model has a Sketchfab Standard license; publicly distributing its extractable asset data may not be permitted. Confirm permission for the intended public game distribution, including underlying character IP, before uploading.

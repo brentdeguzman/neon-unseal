@@ -1,16 +1,9 @@
-NEON UNSEAL v0.14 — POP ARCADE
+NEON UNSEAL: REBIRTH v0.16 — MYSTERY VAULT
 
-Extract all files together. Open Neon_Unseal.html in Chrome or Edge. Internet access is required for Three.js and VRM library CDN imports; both GLB characters are bundled. Choose Red Haired Girl or Juri Han. WASD/arrows to move, hold Space to cut, release to break closed loops.
+LOCAL: Extract ALL contents, then open index.html in Chrome or Edge. The five supplied GLBs are bundled as classic JavaScript chunks under assets/. No manual model import is necessary. Internet is required for the Three.js / three-vrm CDN and the three optional online VRoid models; this is not a fully offline package.
 
-Red Haired Girl: original asset title "anime girl" by demidrew, CC BY 4.0, per embedded GLB metadata. Source: https://sketchfab.com/3d-models/anime-girl-3dc65ecd2fc04f16bea1ec3d7b4673f0
-License: https://creativecommons.org/licenses/by/4.0/
-Changes: runtime normalization, model-specific puzzle grid, opaque regional shader, no changes to original textures or outfit. Original static pose retained (no rig).
+GITHUB PAGES: Before publishing, confirm all asset redistribution rights (see CREDITS.txt). In particular Centurion uses the Sketchfab Standard license. Copy index.html, assets/, .nojekyll and credits into the publishing folder. No duplicate Neon_Unseal.html is needed. Remove obsolete juri-part-*.js, juri-assemble.js, juri-regions.js, red-model.js and red-surface.js if not used by another page. Merge the included .gitattributes rule with your existing rules so the assets are stored in regular Git, not LFS. Each chunk is below 17 MiB and GitHub's 25 MB browser upload limit; Git LFS is not needed. GitHub Pages must publish the folder containing index.html.
 
-Juri Han asset: lawlietrecluze, Sketchfab metadata CC BY 4.0; original character Capcom. Source: https://sketchfab.com/3d-models/streer-fighter-juri-han-t-pose-3b7fc93f59c04a668c108961168cf967. Verify third-party character rights before redistribution.
-Other avatars use remote sources as before.
+HOW TO PLAY: WASD / arrows move, hold Space to draw, release after completing a loop. Q/E or drag to rotate, wheel zoom, F follows mascot, Esc pauses. Clear 75% to win and uncover the entire model.
 
-Pop Arcade: bundled characters now use merged four-sided tiles (Red 250 quads; Juri 247 quads and 6 triangles). Tiles follow the existing surface and retain opaque seal mapping. The remaining VRoid models use their existing grids. New title, help, credits and character select screens. Internet still required for the engine.
-
-
-GITHUB PAGES HOTFIX v0.14.1
-The old juri-model.js is not used. Remove it from the deployed folder. All six juri-part files and juri-assemble.js must be uploaded as regular Git files, not LFS pointers. If Git LFS uses a wildcard rule such as *.js, adjust .gitattributes so these files are not tracked by LFS. index.html is the Pages entry and Neon_Unseal.html is the equivalent local entry. Upload all files into the same publishing directory. Original model data is unchanged.
+The vault is a closed rounded rectangular enclosure rather than a skin-tight mannequin. Tile dimensions vary to fit the bounds of each model. The starting pose is preserved for VRoid avatars; prior custom body/arm overrides are disabled. The source models are unmodified; Juri's existing optional static pose approximations remain.
